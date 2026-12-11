@@ -386,3 +386,223 @@ a{color:inherit;text-decoration:none}button{font:inherit}button:focus-visible,a:
   width: 22px;
   height: 8px;
 }
+
+
+
+/* ========================================
+   KPL INFOTECH - CLEAN CORPORATE HERO
+======================================== */
+
+.hero.hero-clean {
+  min-height: 620px;
+  display: flex;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  color: #101827;
+  background: linear-gradient(
+    110deg,
+    #f7fafc 0%,
+    #f1f8fc 55%,
+    #eaf7f8 100%
+  );
+}
+
+.hero-clean .hero-clean-inner {
+  display: grid;
+  grid-template-columns: 1fr 1.08fr;
+  align-items: center;
+  gap: 65px;
+  padding-top: 75px;
+  padding-bottom: 75px;
+}
+
+.hero-clean-copy {
+  max-width: 600px;
+}
+
+.hero-clean-label {
+  display: inline-block;
+  color: #1689b7;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 22px;
+}
+
+.hero-clean-copy h1 {
+  color: #101827;
+  font-size: clamp(43px, 5vw, 72px);
+  line-height: 1.08;
+  letter-spacing: -3px;
+  font-weight: 900;
+  margin: 0;
+}
+
+.hero-clean-copy p {
+  max-width: 620px;
+  color: #596779;
+  font-size: 16px;
+  line-height: 1.85;
+  margin: 25px 0 30px;
+}
+
+.hero-clean-actions {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.hero-clean-button {
+  min-height: 52px;
+  padding: 0 25px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: #079fdb;
+  color: #fff;
+  border-radius: 9px;
+  font-size: 13px;
+  font-weight: 800;
+  transition: background .25s, transform .25s;
+}
+
+.hero-clean-button:hover {
+  background: #087eae;
+  transform: translateY(-2px);
+}
+
+/* Image collage */
+
+.hero-clean-gallery {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.hero-gallery-top {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.hero-photo {
+  position: relative;
+  overflow: hidden;
+  background: #e1eaf0;
+  border-radius: 11px;
+}
+
+.hero-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .5s ease;
+}
+
+.hero-photo:hover img {
+  transform: scale(1.04);
+}
+
+.hero-photo-code,
+.hero-photo-team {
+  height: 215px;
+}
+
+.hero-photo-meeting {
+  height: 290px;
+}
+
+.hero-photo-meeting img {
+  object-position: center 45%;
+}
+
+/* Tablet */
+
+@media (max-width: 1000px) {
+  .hero-clean .hero-clean-inner {
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+  }
+
+  .hero-clean-copy h1 {
+    font-size: clamp(38px, 5vw, 55px);
+    letter-spacing: -2px;
+  }
+
+  .hero-photo-code,
+  .hero-photo-team {
+    height: 175px;
+  }
+
+  .hero-photo-meeting {
+    height: 230px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 760px) {
+  .hero.hero-clean {
+    min-height: auto;
+  }
+
+  .hero-clean .hero-clean-inner {
+    grid-template-columns: 1fr;
+    gap: 38px;
+    padding-top: 65px;
+    padding-bottom: 55px;
+  }
+
+  .hero-clean-copy h1 {
+    font-size: clamp(39px, 10vw, 55px);
+    line-height: 1.1;
+    letter-spacing: -2px;
+  }
+
+  .hero-clean-copy p {
+    font-size: 13px;
+    line-height: 1.8;
+    margin: 19px 0 24px;
+  }
+
+  .hero-clean-label {
+    font-size: 9px;
+    margin-bottom: 17px;
+  }
+
+  .hero-gallery-top {
+    gap: 9px;
+  }
+
+  .hero-clean-gallery {
+    gap: 9px;
+  }
+
+  .hero-photo-code,
+  .hero-photo-team {
+    height: 145px;
+  }
+
+  .hero-photo-meeting {
+    height: 205px;
+  }
+}
+
+@media (max-width: 390px) {
+  .hero-clean .hero-clean-inner {
+    padding-top: 48px;
+  }
+
+  .hero-photo-code,
+  .hero-photo-team {
+    height: 120px;
+  }
+
+  .hero-photo-meeting {
+    height: 175px;
+  }
+}
