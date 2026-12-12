@@ -204,14 +204,16 @@ export default function DetailPage({ page }: { page: PageKey }) {
               </div>
             </div>
 
-            {(isAbout || isServices || page === "solutions") && (
+            {(isAbout || isServices || page === "solutions" || page === "industries") && (
               <div
                 className={`detail-about-image ${
                   isServices
                     ? "detail-services-image"
                     : page === "solutions"
                       ? "detail-solutions-image"
-                      : ""
+                      : page === "industries"
+                        ? "detail-industries-image"
+                        : ""
                 }`}
               >
                 <img
@@ -220,14 +222,18 @@ export default function DetailPage({ page }: { page: PageKey }) {
                       ? "/images/services_photo_1.jpg"
                       : page === "solutions"
                         ? "/images/solution_photo_1.jpg"
-                        : "/images/about_photo.jpg"
+                        : page === "industries"
+                          ? "/images/hero-meeting.jpg"
+                          : "/images/about_photo.jpg"
                   }
                   alt={
                     isServices
                       ? "KPL Infotech software development services"
                       : page === "solutions"
                         ? "KPL Infotech business software solutions"
-                        : "KPL Infotech team"
+                        : page === "industries"
+                          ? "Industries served by KPL Infotech"
+                          : "KPL Infotech team"
                   }
                 />
               </div>

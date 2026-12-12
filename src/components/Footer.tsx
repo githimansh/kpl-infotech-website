@@ -45,10 +45,9 @@ export default function Footer() {
           <div className="footer-links">
             <span className="footer-label">GET IN TOUCH</span>
 
-            <a href={`mailto:${company.email}`}>
-              {company.email}
-            </a>
-
+            <a href={`mailto:${company.email}`}>{company.email}</a>
+            <a href="tel:+918935914369">+91 89359 14369</a>
+            <a href="https://wa.me/918935914369" target="_blank" rel="noreferrer">WhatsApp us</a>
             <span>{company.address}</span>
           </div>
 

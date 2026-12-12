@@ -16,7 +16,9 @@ export default function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
         >
-          <span className="hero-clean-label">KPL INFOTECH · DIGITAL SOLUTIONS</span>
+          <span className="hero-clean-label">
+            KPL INFOTECH · DIGITAL SOLUTIONS
+          </span>
 
           <h1>
             Building Digital
@@ -32,9 +34,24 @@ export default function Hero() {
             businesses and students grow with modern technology.
           </p>
 
+          {/* Hero actions */}
           <div className="hero-clean-actions">
-            <a href="#services" className="hero-clean-button">
-              Explore Services <ArrowUpRight size={17} />
+            <a
+              href="/services"
+              className="hero-clean-button"
+              aria-label="Explore KPL Infotech services"
+            >
+              Explore Services
+              <ArrowUpRight size={17} />
+            </a>
+
+            <a
+              href="#contact"
+              className="hero-clean-contact"
+              aria-label="Contact KPL Infotech"
+            >
+              Contact Us
+              <ArrowUpRight size={17} />
             </a>
           </div>
         </motion.div>
